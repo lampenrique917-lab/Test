@@ -1,0 +1,55 @@
+.basket-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+}
+
+.basket-item:last-child {
+  border-bottom: none;
+}
+
+.basket-item-name {
+  flex: 1;
+}
+
+.basket-item-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.basket-item-price {
+  font-weight: 500;
+  min-width: 60px;
+  text-align: right;
+}
+
+.remove-button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.remove-button:hover {
+  background: #c82333;
+  transform: scale(1.1);
+}
+
+.remove-button:active {
+  transform: scale(0.95);
+}

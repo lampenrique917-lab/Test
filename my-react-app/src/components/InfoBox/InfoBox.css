@@ -1,0 +1,22 @@
+.info-box {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border-left: 4px solid #667eea;
+}
+
+.info-box h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.info-box ul {
+  margin: 0.5rem 0 1.5rem 0;
+  padding-left: 1.5rem;
+  color: #555;
+}
+
+.info-box li {
+  margin: 0.5rem 0;
+}

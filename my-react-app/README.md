@@ -1,16 +1,49 @@
-# React + Vite
+# Acme Widget Co - Shopping Basket
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Shopping basket system for Acme Widget Co built with React and TypeScript.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- TypeScript implementation
+- Basket class with `add()`, `remove()`, and `total()` methods
+- Component-based React UI
+- Configurable products, delivery rules, and offers
 
-## React Compiler
+## Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── components/    # React components
+├── hooks/         # Custom hooks
+├── Basket.ts      # Core basket logic
+├── config.ts      # Configuration
+└── types.ts       # TypeScript types
+```
+
+## Configuration
+
+- **Products**: Red Widget ($32.95), Green Widget ($24.95), Blue Widget ($7.95)
+- **Delivery**: Under $50: $4.95 | $50-$89.99: $2.95 | $90+: Free
+- **Offer**: Buy one red widget, get the second half price
+
+## Example Baskets
+
+| Products | Total |
+|----------|-------|
+| B01, G01 | $37.85 |
+| R01, R01 | $54.37 |
+| R01, G01 | $60.85 |
+| B01, B01, R01, R01, R01 | $98.27 |
+
+## Assumptions
+
+- Red widget offer applies to pairs (2nd item gets 50% off)
+- Delivery calculated after discounts
+- Values rounded to 2 decimal places
